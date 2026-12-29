@@ -59,9 +59,13 @@ Pine Script v6 is current. Many older scripts are v4 or v5, so there's a section
 
 These projects run or parse Pine code in other languages. Check each project's licence before you build on it.
 
-- [LuxAlgo/PineTS](https://github.com/LuxAlgo/PineTS) - A TypeScript runtime that runs v5 and v6 source in Node.js and the browser. AGPL-3.0.
+Short answer to "can I run Pine Script without TradingView": yes, in a browser editor that runs Pine, with PineTS in JavaScript, or with PyneCore in Python. The first entry compares the options.
+
+- [sidechairhq/pine-script-outside-tradingview](https://github.com/sidechairhq/pine-script-outside-tradingview) - A comparison of ways to run Pine outside TradingView (a browser runner, PyneCore, PineTS, a manual port), steps for the browser route, a v5 strategy example, three v6 debugging scripts and a checked Python port of `ta.rsi`. MIT. Made by the Sidechair team.
+- [Sidechair: Run Pine Script outside TradingView](https://sidechair.trading/pine/docs/guide/run-pine-script-outside-tradingview?ref=gh-awesome) - A guide to running a script in Sidechair's browser editor with no TradingView account, what carries over, and what returns `na`. Made by the Sidechair team.
+- [LuxAlgo/PineTS](https://github.com/LuxAlgo/PineTS) - A TypeScript runtime that runs v5 and v6 source in Node.js and the browser; its README marks native v6 support as experimental. You supply the market data. AGPL-3.0, or a commercial licence.
 - [LuxAlgo/pinets-cli](https://github.com/LuxAlgo/pinets-cli) - Run Pine indicators from the command line, built on PineTS. AGPL-3.0.
-- [PyneSys/pynecore](https://github.com/PyneSys/pynecore) - Pine-style trading code in Python, with Pine's bar-by-bar semantics. Apache-2.0.
+- [PyneSys/pynecore](https://github.com/PyneSys/pynecore) - Indicators and strategies in Python with Pine's bar-by-bar semantics. It runs Python written in its API; its README says a separate PyneSys converter service turns `.pine` files into Python. Apache-2.0.
 - [be-thomas/OpenPineScript](https://github.com/be-thomas/OpenPineScript) - An engine that runs Pine v1 to v6 locally; also on npm and PyPI. GPL-3.0.
 - [pineforge-4pass/pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) - A C++17 backtesting engine; a separate codegen turns Pine into C++. Apache-2.0.
 - [elbakramer/pynescript](https://github.com/elbakramer/pynescript) - Parse Pine into an AST in Python and unparse it back to Pine. LGPL-3.0.
