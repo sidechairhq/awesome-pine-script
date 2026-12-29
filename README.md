@@ -45,6 +45,7 @@ Pine Script v6 is current. Many older scripts are v4 or v5, so there's a section
 
 - [To Pine Script version 6](https://www.tradingview.com/pine-script-docs/migration-guides/to-pine-version-6/) - TradingView's v5 to v6 migration guide.
 - [To Pine Script version 5](https://www.tradingview.com/pine-script-docs/migration-guides/to-pine-version-5/) - The v4 to v5 guide.
+- [sidechairhq/pine-v5-to-v6](https://github.com/sidechairhq/pine-v5-to-v6) - Every breaking change in TradingView's v5 to v6 guide as a small v5 file and its v6 fix, with the compiler error each one raises and a copyable checklist. MIT. Made by the Sidechair team.
 - [Sidechair: Pine Script v5 to v6](https://sidechair.trading/pine/docs/guide/pine-script-v5-to-v6?ref=gh-awesome) - A short guide to what v6 changes. Made by the Sidechair team.
 - [Sidechair: Pine Script Version Checker](https://sidechair.trading/pine-version-checker?ref=gh-awesome) - Paste a script and see whether it's v4, v5 or v6 and what to change to reach v6. It reads text only and doesn't compile or run the script. Made by the Sidechair team.
 
