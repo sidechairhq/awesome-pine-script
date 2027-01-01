@@ -55,6 +55,7 @@ Pine Script v6 is current. Many older scripts are v4 or v5, so there's a section
 - [Alorse/pinescript-strategies](https://github.com/Alorse/pinescript-strategies) - Indicators, strategies and alert scripts in Pine v4 and v5. Its README says CI checks syntax and backtests the v5 strategies on a saved BTCUSDT snapshot.
 - [pinecoders/pine-utils](https://github.com/pinecoders/pine-utils) - Reusable snippets and tips from PineCoders. Last updated in 2019, so the syntax is old; use it for ideas.
 - [sidechairhq/pine-script-examples](https://github.com/sidechairhq/pine-script-examples) - 25 indicators and 8 strategies in Pine v6, each with a guide and a one-click link into a browser editor. MIT. Made by the Sidechair team.
+- [pipledgerfx/pine-script-strategies](https://github.com/pipledgerfx/pine-script-strategies) - 35 strategies in Pine v6 for forex, gold and index charts, each with its entry, stop and exit rules. MIT. Made by PipLedger.
 
 ## Run Pine outside TradingView
 
